@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Update Book Details</title>
+    <style>
+        /* General reset */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f4f4f9;
+            color: #333;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            flex-direction: column;
+        }
+
+        h2 {
+            font-size: 28px;
+            margin-bottom: 20px;
+            color: #4CAF50;
+        }
+
+        .form-container {
+            background-color: #fff;
+            padding: 30px;
+            border-radius: 8px;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+            width: 100%;
+            max-width: 400px;
+        }
+
+        form {
+            display: flex;
+            flex-direction: column;
+        }
+
+        label {
+            font-size: 16px;
+            margin: 10px 0 5px;
+        }
+
+        input[type="text"] {
+            padding: 10px;
+            font-size: 16px;
+            border: 1px solid #ccc;
+            border-radius: 4px;
+            margin-bottom: 15px;
+        }
+
+        input[type="submit"] {
+            padding: 10px 20px;
+            background-color: #FF9800;
+            color: white;
+            font-size: 16px;
+            border: none;
+            border-radius: 4px;
+            cursor: pointer;
+            transition: background-color 0.3s ease;
+        }
+
+        input[type="submit"]:hover {
+            background-color: #e6892f;
+        }
+
+        input[type="submit"]:active {
+            background-color: #d3741f;
+        }
+
+    </style>
+</head>
+<body>
+
+    <div class="form-container">
+        <h2>Update Book Details</h2>
+        <form action="upd" method="post">
+            <label for="obid">Enter Old BookId:</label>
+            <input type="text" name="obid" id="obid" required> <br>
+
+            <label for="nbid">Enter New BookId:</label>
+            <input type="text" name="nbid" id="nbid" required> <br>
+
+            <label for="name">Enter Book Name:</label>
+            <input type="text" name="name" id="name" required> <br>
+
+            <label for="aut">Enter Author Name:</label>
+            <input type="text" name="aut" id="aut" required> <br>
+
+            <label for="price">Enter Book Price:</label>
+            <input type="text" name="price" id="price" required> <br>
+
+            <label for="qty">Enter Book Quantity:</label>
+            <input type="text" name="qty" id="qty" required> <br>
+
+            <input type="submit" name="submit" value="Update Book">
+        </form>
+    </div>
+
+</body>
+</html>

@@ -1,0 +1,226 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Arial', sans-serif;
+    background-color: #f4f4f4;
+    color: #333;
+    line-height: 1.6;
+}
+
+/* Header Styling */
+header {
+    background: linear-gradient(135deg, #3498db, #2c3e50);
+    color: white;
+    padding: 20px 0;
+    text-align: center;
+}
+
+header h1 {
+    font-size: 32px;
+    font-weight: bold;
+}
+
+.auth-buttons {
+    margin-top: 20px;
+}
+
+.auth-buttons button {
+    background-color: #2980b9;
+    color: white;
+    border: none;
+    padding: 12px 24px;
+    cursor: pointer;
+    margin: 0 10px;
+    font-size: 18px;
+    border-radius: 5px;
+    transition: background-color 0.3s;
+}
+
+.auth-buttons button:hover {
+    background-color: #1f6fa1;
+}
+
+/* Section Styling */
+section {
+    padding: 40px 0;
+}
+
+/* About Us Section */
+.about-us {
+    background-color: #fff;
+    padding: 40px 0;
+    text-align: center;
+}
+
+.about-us h2 {
+    font-size: 28px;
+    color: #2c3e50;
+    margin-bottom: 20px;
+}
+
+.about-us p {
+    font-size: 18px;
+    color: #555;
+    max-width: 800px;
+    margin: 0 auto;
+    line-height: 1.8;
+}
+
+/* Features Section */
+.features {
+    background-color: #f9f9f9;
+    padding: 60px 0;
+}
+
+.features h2 {
+    font-size: 28px;
+    color: #2c3e50;
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+.features .feature {
+    display: inline-block;
+    width: 30%;
+    background: white;
+    padding: 30px;
+    margin: 10px;
+    border-radius: 10px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+    text-align: center;
+    transition: transform 0.3s ease;
+}
+
+.features .feature:hover {
+    transform: translateY(-5px);
+}
+
+.features .feature h3 {
+    font-size: 22px;
+    color: #3498db;
+    margin-bottom: 15px;
+}
+
+.features .feature p {
+    font-size: 16px;
+    color: #555;
+}
+
+/* Books Section */
+.book-list {
+    background-color: #fff;
+    padding: 60px 0;
+}
+
+.book-list h2 {
+    font-size: 28px;
+    color: #2c3e50;
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+.books {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-around;
+    gap: 30px;
+}
+
+.book {
+    background-color: #fff;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+    width: 280px;
+    text-align: center;
+    transition: transform 0.3s ease;
+}
+
+.book:hover {
+    transform: translateY(-5px);
+}
+
+.book img {
+    width: 100%;
+    border-radius: 8px;
+    height: 200px;
+    object-fit: cover;
+}
+
+.book h3 {
+    font-size: 20px;
+    color: #3498db;
+    margin-top: 15px;
+}
+
+.book p {
+    font-size: 16px;
+    color: #555;
+    margin: 10px 0;
+}
+
+.book p strong {
+    color: #333;
+}
+
+/* Contact Info Section */
+.contact-info {
+    background-color: #f9f9f9;
+    padding: 40px 0;
+    text-align: center;
+}
+
+.contact-info h2 {
+    font-size: 28px;
+    color: #2c3e50;
+    margin-bottom: 20px;
+}
+
+.contact-info p {
+    font-size: 16px;
+    color: #555;
+    margin-bottom: 10px;
+}
+
+.contact-info p strong {
+    font-weight: bold;
+}
+
+/* Footer Styling */
+footer {
+    background-color: #2c3e50;
+    color: white;
+    padding: 20px 0;
+    text-align: center;
+}
+
+footer p {
+    font-size: 14px;
+}
+
+/* Media Queries for Responsiveness */
+@media (max-width: 768px) {
+    .features .feature {
+        width: 45%;
+    }
+
+    .books {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .book {
+        width: 80%;
+    }
+}
+
+@media (max-width: 480px) {
+    .features .feature {
+        width: 100%;
+    }
+}
